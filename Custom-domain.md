@@ -24,3 +24,5 @@ Navigate to the Pages settings in the GitHub repository and do the following. Se
 <img width="1113" alt="ghpages" src="https://user-images.githubusercontent.com/13775259/157881992-e012aecb-dec5-4b93-a0e8-904978ff8855.png">
 
 ## Troubleshooting
+
+> ⏳ Be patient. Changes to DNS records need time to propagate, so wait at least 24 hours if something is not working as expected.
