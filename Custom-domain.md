@@ -13,6 +13,13 @@ On [domains.google.com](https://domains.google.com), go to the the [DNS settings
 ```
 but this may be subject to change in the future.
 
+To allow accessing the site with and without `www.` in front of the domain name, we must enable this explicitly. The `www` is a subdomain, but visiting it is often treated as equivalent to visiting the apex domain itself. As such, we want to support this for the sake of convenience and to avoid user confusion. The [GitHub documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain-and-the-www-subdomain-variant) suggests setting a `CNAME` record for `www` and point it to `cmrcs.github.io` (the default GitHub Pages address for this repository).
+
+The screenshot below summarises the records that need to be set:
+
+<img width="1414" alt="googledomains" src="https://user-images.githubusercontent.com/13775259/157886701-6c8361a2-56b4-4859-a260-038062c35829.png">
+
+
 ## GitHub Pages
 
 Navigate to the Pages settings in the GitHub repository and do the following. See the screenshot below for clarification.
